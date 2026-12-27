@@ -39,6 +39,63 @@
  .hero .date{top:24%;font-weight:600;color:#fff;text-shadow:0 2px 5px #123d6e,0 0 12px #123d6eaa}
 }
 @media(max-width:380px){.hero h1{top:15%}.hero .date{top:25%}}
+/* Schermata iniziale smartphone: testi nel cielo */
+
+@media screen and (max-width: 700px) {
+
+  /* Fiore e scritta superiore */
+  .hero .eyebrow {
+    top: 2.5%;
+    gap: 2px;
+    font-size: clamp(16px, 4vw, 22px);
+  }
+
+  /* Nuovo fiore decorativo */
+  .hero .eyebrow::before {
+    content: "✾";
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.1;
+    color: white;
+    background: none;
+    height: auto;
+    flex: none;
+  }
+
+  .hero .eyebrow::after {
+    display: none;
+  }
+
+  /* Nomi più in alto */
+  .hero h1 {
+    top: 10%;
+    font-size: clamp(58px, 15vw, 100px);
+  }
+
+  /* Data più in alto */
+  .hero .date {
+    top: 20%;
+    font-size: clamp(20px, 4.8vw, 27px);
+    color: white;
+    text-shadow: 0 2px 6px #17426b;
+  }
+
+}
+
+/* Adattamento per telefoni più piccoli */
+
+@media screen and (max-width: 380px) {
+
+  .hero h1 {
+    top: 11%;
+  }
+
+  .hero .date {
+    top: 21%;
+  }
+
+}
 </style><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Italianno&display=swap" rel="stylesheet"></head><body><nav><a class="brand" href="#inizio">L &amp; A</a><div class="links"><a href="#frase">Scopri di più</a><a href="#celebrazione">Celebrazione</a><a href="#ricevimento">Ricevimento</a><a href="#rsvp">RSVP</a><a href="#lista-nozze">Lista nozze</a></div></nav>
 <header class="hero" id="inizio"><div class="hero-copy"><div class="floral">❧ ✿ ❧</div><div class="eyebrow"><span class="desktop-label">Ci sposiamo!</span><span class="mobile-label">Ci sposiamo!</span></div><h1>Luci e Ale</h1><div class="date">17 · 07 · 2027</div><a class="button" href="#frase">Scopri di più ↓</a></div><div class="photo-wrap"><img class="hero-photo" src="foto1.jpg" alt="Lucia e Alessandro in montagna" fetchpriority="high"></div></header>
 <section class="quote" id="frase"><div class="reveal"><div class="floral">❧ ✿ ❧</div><blockquote>«Non può un uomo voler bene ad una donna, se non la guarda amando il suo destino; uno non è compagno di un altro, se non lo guarda pensando al suo destino»</blockquote><cite>Luigi Giussani</cite><br><a class="button" href="#celebrazione">Scopri la celebrazione ↓</a></div></section>
