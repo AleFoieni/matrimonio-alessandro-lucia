@@ -68,28 +68,33 @@
     padding-bottom: 35px;
   }
 }
-/* Fotografia a tutto schermo su smartphone */
+/* Correzione definitiva fotografia smartphone */
 
-@media (max-width: 650px) {
+@media screen and (max-width: 650px) {
 
   .hero {
+    width: 100%;
     min-height: 100svh;
-    background: #dcecf2;
+    background: none;
   }
 
   .hero-inner {
+    width: 100%;
     min-height: 100svh;
-    padding-bottom: 55px;
   }
 
   .hero::before {
-    background:
+    background-image:
       linear-gradient(
         to top,
         rgba(20, 30, 35, 0.75),
         transparent 60%
       ),
-      url("foto1.webp") center center / cover no-repeat;
+      url("foto1.webp");
+
+    background-size: 100% 100%, cover;
+    background-position: center center;
+    background-repeat: no-repeat;
   }
 
 }
