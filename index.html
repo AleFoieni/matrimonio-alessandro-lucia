@@ -29,13 +29,39 @@
  .hero .button{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap;text-shadow:none}
 }
 @media(max-width:380px){.hero h1{font-size:clamp(55px,15vw,70px)}.hero .date{top:27%}}
-</style><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Italianno&display=swap" rel="stylesheet"></head><body><nav><a class="brand" href="#inizio">L &amp; A</a><div class="links"><a href="#frase">La nostra frase</a><a href="#celebrazione">Celebrazione</a><a href="#ricevimento">Ricevimento</a><a href="#rsvp">RSVP</a><a href="#lista-nozze">Lista nozze</a></div></nav>
-<header class="hero" id="inizio"><div class="hero-copy"><div class="floral">❧ ✿ ❧</div><div class="eyebrow"><span class="desktop-label">Ci sposiamo!</span><span class="mobile-label">Save the date</span></div><h1>Luci e Ale</h1><div class="date">17 · 07 · 2027</div><a class="button" href="#frase">Scopri di più ↓</a></div><div class="photo-wrap"><img class="hero-photo" src="foto1.jpg" alt="Lucia e Alessandro in montagna" fetchpriority="high"></div></header>
+
+/* Ultime rifiniture mobile: cielo libero e data leggibile */
+@media(max-width:700px){
+ .hero .eyebrow{top:5%;display:flex;flex-direction:column;gap:3px;font-size:clamp(17px,4.2vw,23px);letter-spacing:.22em}
+ .hero .eyebrow::before{content:"❧ ✿ ❧";height:auto;flex:none;background:none;font-size:clamp(20px,5vw,28px);line-height:1.1;letter-spacing:.14em}
+ .hero .eyebrow::after{display:none}
+ .hero h1{top:14%;text-shadow:0 2px 6px #264a6580}
+ .hero .date{top:24%;font-weight:600;color:#fff;text-shadow:0 2px 5px #123d6e,0 0 12px #123d6eaa}
+}
+@media(max-width:380px){.hero h1{top:15%}.hero .date{top:25%}}
+</style><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Italianno&display=swap" rel="stylesheet"></head><body><nav><a class="brand" href="#inizio">L &amp; A</a><div class="links"><a href="#frase">Scopri di più</a><a href="#celebrazione">Celebrazione</a><a href="#ricevimento">Ricevimento</a><a href="#rsvp">RSVP</a><a href="#lista-nozze">Lista nozze</a></div></nav>
+<header class="hero" id="inizio"><div class="hero-copy"><div class="floral">❧ ✿ ❧</div><div class="eyebrow"><span class="desktop-label">Ci sposiamo!</span><span class="mobile-label">Ci sposiamo</span></div><h1>Luci e Ale</h1><div class="date">17 · 07 · 2027</div><a class="button" href="#frase">Scopri di più ↓</a></div><div class="photo-wrap"><img class="hero-photo" src="foto1.jpg" alt="Lucia e Alessandro in montagna" fetchpriority="high"></div></header>
 <section class="quote" id="frase"><div class="reveal"><div class="floral">❧ ✿ ❧</div><blockquote>«Non può un uomo voler bene ad una donna, se non la guarda amando il suo destino; uno non è compagno di un altro, se non lo guarda pensando al suo destino»</blockquote><cite>Luigi Giussani</cite><br><a class="button" href="#celebrazione">Scopri la celebrazione ↓</a></div></section>
 <section class="venue church" id="celebrazione"><div class="venue-card reveal"><div class="section-title">Sabato 17 luglio 2027</div><h2>La celebrazione</h2><p class="time">Ore 11:30</p><p><strong>Parrocchia S. Maria Assunta</strong><br>Via Chiesa, 8<br>13856 Vigliano Biellese (BI)</p><a class="button" href="https://maps.app.goo.gl/juvJnNBBdFDKxCQs7" target="_blank" rel="noopener noreferrer">Indicazioni per la chiesa ↗</a></div></section>
 <section class="venue reception" id="ricevimento"><div class="venue-card reveal"><div class="section-title">Festeggiamo insieme</div><h2>Il ricevimento</h2><p><strong>B&amp;B Il Cortile</strong><br>Via Pietro Bora, 22<br>13900 Biella (BI)</p><div class="note"><strong>Meno di 10 minuti in auto</strong> dalla chiesa alla location, indicativamente.</div><p>La festa terminerà <strong>entro le ore 22:00</strong>.</p><p class="subtle">Per il rientro a Milano considera indicativamente 1 ora e 15 minuti / 1 ora e 30 minuti in auto, secondo traffico e percorso.</p><a class="button" href="https://maps.app.goo.gl/M5KmW4dthPyQnXma8" target="_blank" rel="noopener noreferrer">Indicazioni per il ricevimento ↗</a></div></section>
 <section class="section rsvp" id="rsvp"><div class="center reveal"><div class="floral">✿</div><h2>Ci sarete?</h2><p>Saremo felici di condividere questo giorno con voi. Presto potrete confermare qui la vostra presenza.</p><span class="placeholder">Conferma presenza in arrivo</span></div></section>
 <section class="section gift" id="lista-nozze"><div class="center reveal"><div class="floral">❧ ✿ ❧</div><h2>Lista nozze</h2><p>Il regalo più bello sarà avervi accanto. Aggiungeremo presto qui tutte le informazioni per chi desidera farci un pensiero.</p><span class="placeholder">Dettagli in arrivo</span></div></section>
 <footer>Lucia &amp; Alessandro<br><small>17 luglio 2027 · Con amore ♡</small></footer><script>if('IntersectionObserver'in window){const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');ob.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(x=>ob.observe(x))}else document.querySelectorAll('.reveal').forEach(x=>x.classList.add('visible'))</script><script>
-(function(){const nav=document.querySelector('nav');document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id==='#')return;const target=document.querySelector(id);if(!target)return;e.preventDefault();const navH=nav?nav.getBoundingClientRect().height:0;const free=Math.max(0,window.innerHeight-navH);const extra=Math.max(0,(free-Math.min(target.getBoundingClientRect().height,free))/2);const y=window.scrollY+target.getBoundingClientRect().top-navH-extra;window.scrollTo({top:Math.max(0,y),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});history.replaceState(null,'',id)}));})();
+(function(){
+ const nav=document.querySelector('nav');
+ document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const id=a.getAttribute('href');if(id==='#')return;
+  const section=document.querySelector(id);if(!section)return;
+  e.preventDefault();
+  const navH=nav?nav.getBoundingClientRect().height:0;
+  const available=Math.max(100,window.innerHeight-navH);
+  const card=section.matches('.venue')?section.querySelector('.venue-card'):null;
+  const element=card||section;
+  const rect=element.getBoundingClientRect();
+  const desired=navH+Math.max(0,(available-rect.height)/2);
+  const y=Math.max(0,window.scrollY+rect.top-desired);
+  window.scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  history.replaceState(null,'',id);
+ }));
+})();
 </script></body></html>
