@@ -68,6 +68,31 @@
     padding-bottom: 35px;
   }
 }
+/* Fotografia a tutto schermo su smartphone */
+
+@media (max-width: 650px) {
+
+  .hero {
+    min-height: 100svh;
+    background: #dcecf2;
+  }
+
+  .hero-inner {
+    min-height: 100svh;
+    padding-bottom: 55px;
+  }
+
+  .hero::before {
+    background:
+      linear-gradient(
+        to top,
+        rgba(20, 30, 35, 0.75),
+        transparent 60%
+      ),
+      url("foto1.webp") center center / cover no-repeat;
+  }
+
+}
 </style></head><body><nav><a class="brand" href="#inizio">A & L</a><div class="links"><a href="#noi">Noi</a><a href="#giorno">Il giorno</a><a href="#luoghi">Luoghi</a><a href="#rsvp">RSVP</a></div></nav><header class="hero" id="inizio"><div class="hero-inner"><img class="hero-photo" src="foto1.webp" alt="Alessandro e Lucia in montagna" fetchpriority="high"><div class="hero-content"><div class="eyebrow">Ci sposiamo!</div><h1>Alessandro <span style="font-style:italic">&</span> Lucia</h1><div class="date">17 · 07 · 2027</div><a class="btn" href="#giorno">Scopri il nostro giorno ↓</a></div></div></header><main><section class="section" id="giorno"><div class="container reveal"><div class="flourish">❧ ✿ ❧</div><div class="eyebrow">Save the date</div><h2>Il nostro giorno speciale</h2><p>Non vediamo l'ora di festeggiare insieme a voi.</p><div class="countdown" aria-label="Conto alla rovescia"><div><strong id="days">—</strong><span>Giorni</span></div><div><strong id="hours">—</strong><span>Ore</span></div><div><strong id="minutes">—</strong><span>Minuti</span></div><div><strong id="seconds">—</strong><span>Secondi</span></div></div></div></section><section class="section" id="noi"><div class="container reveal"><div class="flourish">✿</div><h2>Un po' di noi</h2><p>Tra panorami, sorrisi e avventure, siamo pronti per il nostro prossimo capitolo.</p><div class="gallery"><img src="foto2.webp" alt="Un nostro ricordo sul lago" loading="lazy"><img src="foto3.webp" alt="Un nostro ricordo insieme" loading="lazy"><img src="foto4.webp" alt="Una giornata all'aria aperta" loading="lazy"></div></div></section><section class="section" id="luoghi"><div class="container reveal"><div class="flourish">❧ ✿ ❧</div><h2>Dove ci vediamo?</h2><p>Presto aggiungeremo tutti i dettagli della giornata.</p><div class="cards"><div class="card"><h3>La cerimonia</h3><p class="muted">Luogo e orario da definire</p></div><div class="card"><h3>Il ricevimento</h3><p class="muted">Location e orario da definire</p></div></div></div></section><section class="section" id="rsvp"><div class="container reveal"><div class="flourish">✿</div><h2>Ci sarete?</h2><p>La conferma di partecipazione sarà disponibile qui non appena avremo preparato il modulo.</p><p class="muted"><em>Modulo RSVP in arrivo</em></p></div></section></main><footer class="footer"><div class="serif" style="font-size:2rem">Alessandro & Lucia</div><p>17 luglio 2027 · Con amore ♡</p></footer><script>
 const target=new Date('2027-07-17T00:00:00+02:00').getTime();function updateCountdown(){let diff=Math.max(0,target-Date.now());const days=Math.floor(diff/86400000);diff%=86400000;const hours=Math.floor(diff/3600000);diff%=3600000;const minutes=Math.floor(diff/60000);const seconds=Math.floor(diff%60000/1000);for(const [id,value] of Object.entries({days,hours,minutes,seconds}))document.getElementById(id).textContent=String(value).padStart(2,'0')}updateCountdown();setInterval(updateCountdown,1000);if('IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}})},{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el))}else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));
 </script></body></html>
